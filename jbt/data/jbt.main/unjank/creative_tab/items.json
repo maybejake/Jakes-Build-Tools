@@ -1,0 +1,13 @@
+{
+  "title": "Jake's Build Tools",
+  "icon": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:item_model": "jbt:owners_manual"
+    }
+  },
+  "items": [
+    {"type": "unjank:loot", "loot": "jbt.main:owners_manual"},
+    {"type": "unjank:group", "items": "#jbt.main:items"}
+  ]
+}

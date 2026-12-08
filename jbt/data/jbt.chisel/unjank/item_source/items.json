@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.chisel:copper_chisel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.chisel:iron_chisel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.chisel:diamond_chisel"
+    }
+  ]
+}

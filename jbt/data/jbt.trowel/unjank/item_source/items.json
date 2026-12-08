@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.trowel:copper_trowel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.trowel:iron_trowel"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.trowel:diamond_trowel"
+    }
+  ]
+}

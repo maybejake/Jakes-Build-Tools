@@ -10,6 +10,9 @@ resource_pack:
   max_format: [104,0]
   pack_format: 104
 
+require:
+  - jbt.plugins.unjank
+
 pipeline:
   - mecha
 

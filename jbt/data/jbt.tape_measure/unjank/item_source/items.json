@@ -1,0 +1,9 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.tape_measure:tape_measure"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "values": [
+    {"id": "jbt.block_wrench:items", "required": false},
+    {"id": "jbt.chisel:items", "required": false},
+    {"id": "jbt.experience_flask:items", "required": false},
+    {"id": "jbt.grass_starter:items", "required": false},
+    {"id": "jbt.hammer:items", "required": false},
+    {"id": "jbt.hardhat:items", "required": false},
+    {"id": "jbt.item_magnet:items", "required": false},
+    {"id": "jbt.mining_helmet:items", "required": false},
+    {"id": "jbt.mob_bag:items", "required": false},
+    {"id": "jbt.rope_ladder:items", "required": false},
+    {"id": "jbt.tape_measure:items", "required": false},
+    {"id": "jbt.trowel:items", "required": false},
+    {"id": "jbt.void_bucket:items", "required": false},
+    {"id": "jbt.void_bundle:items", "required": false}
+  ]
+}

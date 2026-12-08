@@ -1,0 +1,13 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.hardhat:hardhat"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "jbt.hardhat:foremans_hardhat"
+    }
+  ]
+}
